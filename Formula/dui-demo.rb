@@ -1,24 +1,24 @@
 class DuiDemo < Formula
-  desc "Official stock DUI component showcase and Craft-style interactive UI builder"
+  desc "Official pure-stock DUI component showcase with local version switching"
   homepage "https://github.com/dlang-supplemental/dui"
-  version "0.6.2"
+  version "0.7.0"
   license "BSL-1.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/dlang-supplemental/dui/releases/download/v0.6.2/dui-demo-0.6.2-macos-arm64.tar.gz"
-      sha256 "8a9ccdfaaaa9ef349bbff2a657add10171ad75a7068d6e49e1e53fe282f0e9d5"
+      url "https://github.com/dlang-supplemental/dui/releases/download/v0.7.0/dui-demo-0.7.0-macos-arm64.tar.gz"
+      sha256 "aed91c6ddf0b93f811b35aac3dae930aa8e35248061e23fffa03d87ca2a5bd7e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dlang-supplemental/dui/releases/download/v0.6.2/dui-demo-0.6.2-linux-arm64.tar.gz"
-      sha256 "ef889fcc3349b3bb81ecbd738f79bdc779dd39020bb3c0f39df99bddf9c2fade"
+      url "https://github.com/dlang-supplemental/dui/releases/download/v0.7.0/dui-demo-0.7.0-linux-arm64.tar.gz"
+      sha256 "12ab8e3249e70ed9f5d58cbb1dddf6290b6ab208b7a0ce6fc99a5ca1c8d98519"
     end
     on_intel do
-      url "https://github.com/dlang-supplemental/dui/releases/download/v0.6.2/dui-demo-0.6.2-linux-x64.tar.gz"
-      sha256 "c4a1169f70d6e466179db3c0ab066703c360526df748197a359e04a617aeccae"
+      url "https://github.com/dlang-supplemental/dui/releases/download/v0.7.0/dui-demo-0.7.0-linux-x64.tar.gz"
+      sha256 "ee5571c34fd1ea527241da6d20c5464ff07be418d7d43919231edf4098981252"
     end
   end
 
@@ -28,6 +28,6 @@ class DuiDemo < Formula
   end
 
   test do
-    assert_match "0.6.2", shell_output("#{bin}/dui-demo --version")
+    assert_match "0.7.0", shell_output("#{bin}/dui-demo --version")
   end
 end
